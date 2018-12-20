@@ -1,0 +1,1 @@
+[MIT LICENSE](https://github.com/tintinscorpion/Dual-color-Polyline-Animation/blob/master/LICENSE)
