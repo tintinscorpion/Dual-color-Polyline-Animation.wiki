@@ -16,4 +16,4 @@ It gives a cool animation on the polyline.
 
 Gif is given below which shows how the polyline is drawn and then animation takes place on google map.
 
-<img src="https://github.com/tintinscorpion/Dual-color-Polyline-Animation/blob/master/polylinegif.gif"/>
+<img src="https://github.com/tintinscorpion/Dual-color-Polyline-Animation/blob/master/polylinegif.gif" width="250" height="400"/>
